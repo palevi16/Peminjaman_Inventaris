@@ -1,0 +1,22 @@
+# Kredensial database
+# koneksi.php
+
+# Editor & IDE
+.vscode/
+.idea/
+*.sublime-workspace
+
+# File sistem OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Log & file sementara
+*.log
+*.tmp
+*.bak
+error_log
+
+# Dependensi jika ada
+vendor/
+node_modules/
