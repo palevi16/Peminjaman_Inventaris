@@ -26,7 +26,7 @@ Aplikasi web **Sistem Inventaris Peralatan Studio Multimedia dan Dokumentasi Keg
 - **Manajemen Kategori (`admin/kategori.php`, `admin/form_kategori.php`)**: CRUD kategori dengan proteksi `ON DELETE RESTRICT` agar kategori yang masih dipakai data alat tidak terhapus.
 - **Manajemen Data Alat (`admin/barang.php`, `admin/form_barang.php`)**: CRUD peralatan studio (`kode_alat` unik, stok tersedia, stok minimum, kondisi fisik), lengkap dengan pencarian kode/nama dan filter kategori.
 - **Barang Masuk & Transaksi (`admin/form_masuk.php`, `admin/transaksi.php`)**: pencatatan restock barang masuk, persetujuan/penolakan pinjaman, penandaan pengembalian alat (menambah stok kembali), filter jenis & status transaksi, serta penghapusan transaksi dengan *rollback* stok otomatis.
-- **Laporan Rekapitulasi (`admin/laporan.php`)**: rekap arus barang masuk dan keluar berdasarkan rentang tanggal serta opsi cetak laporan (`window.print()`).
+- **Laporan Rekapitulasi (`admin/laporan.php`)**: rekap arus barang masuk dan keluar berdasarkan rentang tanggal serta opsi cetak laporan.
 
 ### 3. Panel Peminjam (`user/`)
 - **Beranda (`user/index.php`)**: ringkasan pengajuan dan daftar peminjaman aktif/menunggu persetujuan.
